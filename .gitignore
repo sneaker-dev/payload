@@ -337,3 +337,6 @@ test/azurestoragedata/
 
 
 licenses.csv
+
+# Pull Request Bot
+pullRequestBot/
